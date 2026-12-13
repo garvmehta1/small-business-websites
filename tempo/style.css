@@ -1,0 +1,65 @@
+:root{--bg:#101110;--ink:#f6f6f0;--accent:#ceff32;--on:#101110;--tint:#252624}
+.logo,h1,h2,h3,.price{font-family:'Barlow Condensed',Impact,sans-serif;font-weight:800;text-transform:uppercase;line-height:.94}
+.logo{display:flex;align-items:center;font-size:36px;font-style:italic;gap:16px}
+.logo i{display:block;background:var(--accent);width:7px;height:26px;box-shadow:10px 0 var(--accent),20px 0 var(--accent);transform:skewX(-22deg);margin:4px 11px 0 6px}
+#myweek{border:1px solid #666;padding:10px 16px;font-size:14px;font-weight:700}
+#myweek span{color:var(--accent);margin-left:8px}
+#myweek:hover{border-color:var(--accent)}
+.hero{position:relative;isolation:isolate;overflow:hidden;border-bottom:5px solid var(--accent)}
+.hero img,.hero:before{position:absolute;inset:0;height:100%;z-index:-2;filter:grayscale(100%);object-position:50% 53%}
+.hero:before{content:'';z-index:-1;background:linear-gradient(90deg,#090909ea 0%,#090909b5 33%,transparent 80%),linear-gradient(0deg,#0007,transparent)}
+.hero .wrap{padding-block:clamp(70px,6.5vw,115px)}
+.tag{color:var(--accent);display:flex;align-items:center;gap:10px}
+.tag:before{content:'';width:25px;height:3px;background:currentColor}
+h1{font-size:clamp(100px,11.9vw,195px);line-height:.82;margin:26px 0 30px;letter-spacing:-.035em}
+em{color:var(--accent)}
+.hero p{max-width:415px;font-size:18px;margin:0 0 32px}
+.cta{text-transform:uppercase;font-size:14px;letter-spacing:.055em}
+.cta span{font-size:24px;line-height:1}
+h2{font-size:clamp(52px,6vw,88px);letter-spacing:-.025em;margin:14px 0 42px}
+h3{font-size:clamp(28px,3vw,44px)}
+#days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+#days button,#billing button{padding:14px 0;background:var(--tint);text-transform:uppercase;font-size:14px;font-weight:bold}
+#days [aria-pressed=true],#billing [aria-pressed=true],.save:hover{background:var(--accent);color:var(--on)}
+.session{display:grid;grid-template-columns:20% 35% 1fr auto;align-items:center;padding:28px 0;border-bottom:1px solid #ffffff38;gap:12px}
+.session small,dialog small{color:#c5c7c1;display:block;font-size:14px;margin-top:6px}
+.session b{font-size:21px}
+.save{border:1px solid var(--accent);color:var(--accent);padding:12px 0;width:108px;font-weight:700}
+#pricing{background:#edeee7;color:var(--on)}
+#pricing .tag{color:#444}
+#billing{display:flex}
+#billing button{background:#dadbd4;padding:12px 20px}
+#billing [aria-pressed=true]{background:var(--on);color:var(--accent)}
+article{padding:clamp(24px,2.6vw,42px);border:1px solid #aaa}
+article:nth-child(2){background:var(--on);color:var(--bg-light,#fff);border-color:transparent}
+article p{margin-bottom:26px}
+.price{font-size:clamp(44px,5vw,78px);margin:30px 0 6px}
+article .cta{background:var(--on);color:var(--ink);width:100%}
+article:nth-child(2) .cta{background:var(--accent);color:var(--on)}
+#faq{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+details{border-bottom:1px solid #ffffff38;padding:18px 0}
+summary{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:18px;gap:12px}
+summary:after{content:'+';color:var(--accent);font-size:26px}
+details[open] summary:after{content:'−'}
+details p{margin:14px 22px 10px 0;color:#ccc}
+footer{border-top:1px solid #ffffff38}
+dialog h2{font-size:44px;margin:0}
+dialog .remove{color:var(--accent);text-decoration:underline}
+@media(max-width:900px){#pricing .row{display:block}#billing{margin:-14px 0 26px}.grid{gap:10px}article{padding:18px}}
+@media(max-width:760px){
+ .hero:before{background:linear-gradient(90deg,#000b,#0003),linear-gradient(0deg,#000b,transparent)}
+ .hero .wrap{padding-block:80px}
+ .tag{font-size:10px}
+ h1{font-size:clamp(68px,19vw,116px)}
+ .hero p{font-size:16px;max-width:310px}
+ #days{gap:3px}
+ #days button{font-size:12px}
+ .session{grid-template-columns:1fr auto;gap:8px}
+ .session div:first-child{display:flex;align-items:baseline;gap:10px}
+ .session b{font-size:16px;color:var(--accent)}
+ .session div:nth-child(3){font-size:14px}
+ .session div:nth-child(3) small{display:inline;margin-left:10px}
+ .save{grid-column:2;grid-row:1/4;width:88px}
+ #faq{grid-template-columns:1fr;gap:0}
+ article{padding:28px}
+}
