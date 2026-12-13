@@ -1,0 +1,41 @@
+:root{--bg:#f7f7f4;--ink:#17191d;--accent:#3149df}
+.wrap{width:min(91%,1550px)}
+header{border-bottom:1px solid #0002}
+.signature{display:flex;align-items:center;gap:12px;font-weight:700;font-size:22px;letter-spacing:-.055em}
+.signature svg,.tag,h1 i{color:var(--accent)}
+.source{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600}
+.source span{font-size:22px}
+.source:hover,h2 span{color:var(--accent)}
+.intro{padding:clamp(44px,5vw,90px) 0 clamp(36px,4vw,64px)}
+h1{font-size:clamp(52px,6.25vw,112px);line-height:1;letter-spacing:-.075em;font-weight:500}
+h1 i{font-family:'Instrument Serif',Georgia,serif;font-weight:400;letter-spacing:-.025em;font-size:1.1em}
+p{color:#55585d}
+.intro p{margin-top:20px;font-size:clamp(16px,1.4vw,22px)}
+.project{display:block;min-width:0}
+.preview{container-type:inline-size;position:relative;aspect-ratio:1.38;background:#e1d4c2;overflow:hidden;display:grid;place-items:center;border-radius:10px}
+.project:nth-child(2) .preview{background:#535553}
+.project:nth-child(3) .preview{background:#c8cdc0}
+iframe{display:block;position:absolute;left:5%;top:6.5%;transform-origin:top left;border:none;pointer-events:none;width:1200px;height:840px;transform:scale(calc(100cqw / 1330px));box-shadow:0 40px 65px #0003;transition:transform .4s}
+@supports not (transform:scale(calc(100cqw / 1330px))){
+ iframe{width:312.5cqw;height:218.75cqw;transform:scale(.29)}
+}
+.project:hover iframe,.project:focus-visible iframe{transform:translate(-3cqw,-2cqw) scale(calc(100cqw / 1250px))}
+.copy{padding:24px 2px}
+.tag{font-size:11px}
+h2{display:flex;justify-content:space-between;align-items:center;font-size:clamp(23px,2.15vw,38px);font-weight:600;line-height:1.2;letter-spacing:-.05em;margin:10px 0}
+h2 span{transition:transform .25s}
+.project:hover h2 span{transform:translate(3px,-3px)}
+.copy p{max-width:350px}
+footer .wrap{border-top:1px solid #0002;margin-top:54px;color:#55585d}
+@media(max-width:900px){
+ .grid{grid-template-columns:1fr;max-width:600px;margin:auto}
+ .intro{max-width:600px;margin:auto}
+ h1{font-size:clamp(45px,11vw,74px)}
+ h1 i{display:block}
+ .signature{font-size:19px;gap:8px}
+ .signature svg{width:28px}
+ .copy{padding:20px 0}
+ h2{font-size:28px}
+ .copy p{max-width:none}
+ footer .wrap{margin-top:22px}
+}
