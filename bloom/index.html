@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bloom Bakehouse · Coffee & pastries in Indiranagar</title>
+<meta name="description" content="Explore Bloom’s pastries, coffee and pickup menu in this interactive café website demo.">
+<meta name="theme-color" content="#fcf5e5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght,SOFT,WONK@9..144,500..900,100,1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../base.css"><link rel="stylesheet" href="style.css">
+<script defer src="../common.js"></script><script defer src="menu.js"></script>
+</head>
+<body>
+<header class="wrap">
+  <a href="#" class="brand">bloom<span>✿</span></a>
+  <nav><a href="#menu">Menu</a><a href="#story">Our story</a><a href="#visit">Visit us</a></nav>
+  <button id="bag" class="cta"><svg width="20" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16l1 15H3zM8 10V6a4 4 0 0 1 8 0v4"/></svg> Basket <span id="count" aria-live="polite">0</span></button>
+</header>
+<main>
+  <section class="hero wrap">
+    <div>
+      <div class="tag"><span>✳</span> Indiranagar · Bengaluru</div>
+      <h1>Good days<br>start <em>here.<svg viewBox="0 0 250 24" aria-hidden="true"><path d="M4 19 Q104 -4 246 10 Q129 6 33 21" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></em></h1>
+      <p>Flaky croissants, single-origin coffee and a sunny corner to call your own.</p>
+      <a class="cta" href="#menu">Explore the menu <span>↓</span></a>
+    </div>
+    <figure><img fetchpriority="high" alt="Freshly poured coffee at the bakehouse" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&amp;fit=crop&amp;w=1100&amp;q=85">
+      <svg class="badge" viewBox="0 0 140 140" aria-label="Baked fresh every day">
+        <defs><path id="ring" d="M70 70m-50 0a50 50 0 1 1 100 0a50 50 0 1 1-100 0"/></defs>
+        <circle cx="70" cy="70" r="69" fill="#ffcf64"/>
+        <text fill="currentColor" font-weight="700" font-size="13" letter-spacing="2.2"><textPath href="#ring" startOffset="0">BAKED FRESH ✳ EVERY DAY ✳ </textPath></text>
+        <g stroke="currentColor" stroke-width="4" stroke-linecap="round" fill="none"><path d="M40 63h53q-1 34-26 34T40 63m53 4q23-6 13 11-5 7-16 6M38 99h57M60 53q6-5 0-10M73 53q6-5 0-10M61 81q6 7 13 0M59 72v2m17-2v2"/></g>
+      </svg>
+    </figure>
+  </section>
+  <div class="strip" aria-hidden="true"><div>Small batches ✿ Fresh pastries ✿ Local coffee ✿ Small batches ✿ Fresh pastries ✿ Local coffee ✿ Small batches ✿ Fresh pastries ✿ Local coffee ✿</div></div>
+  <section id="menu" class="wrap section">
+    <h2>On the menu</h2>
+    <div class="filters" aria-label="Filter menu"><button aria-pressed="true">All</button><button aria-pressed="false">Coffee</button><button aria-pressed="false">Bakery</button></div>
+    <div id="items" class="grid"></div>
+  </section>
+  <section id="story"><div class="wrap section">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="The café seating area">
+    <div><h2>Our little corner</h2><p>Bloom began with a borrowed oven and a Sunday pastry box for friends. Now we roll the dough every morning and pull the first espresso at eight.</p>
+    <div id="visit"><h3>Come by for a cup</h3>Indiranagar, Bengaluru<br>Tuesday – Sunday · 8 am – 7 pm<br>Closed Mondays</div></div>
+  </div></section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#">bloom✿</a><span>Fictional café · Demo orders only</span><a href="../">More projects by Garv ↗</a></div></footer>
+</body></html>
