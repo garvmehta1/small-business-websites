@@ -1,6 +1,6 @@
 :root{--bg:#fff7e6;--ink:#561e13;--accent:#b9351e;--on:#fff8ec;--tint:#f6dfbb}
-h1,h2,h3,.brand,.strip{font-family:Fraunces,Georgia,serif;letter-spacing:-.055em;line-height:1.02}
-.brand{font-size:clamp(36px,4vw,54px);font-weight:900;letter-spacing:-.085em;color:var(--accent)}
+h1,h2,h3,.brand,.strip{font-family:Fraunces,Georgia,serif;letter-spacing:-.025em;line-height:1.02}
+.brand{font-size:clamp(36px,4vw,54px);font-weight:900;letter-spacing:-.055em;color:var(--accent)}
 .brand span{font-size:.65em;vertical-align:top;margin-left:4px}
 .cta,.filters button{border-radius:100px}
 #bag{gap:10px;padding:11px 18px;background:var(--ink)}
@@ -48,3 +48,8 @@ dialog h2{font-size:32px}
  figure img{aspect-ratio:1.12}
 }
 @media(max-width:540px){.grid{grid-template-columns:1fr}}
+@media(min-width:1000px) and (max-height:720px){
+ .hero{padding:2vw 0 4vw}
+ figure{width:82%;margin:auto}
+ h1{font-size:min(7vw,100px)}
+}

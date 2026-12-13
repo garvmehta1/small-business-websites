@@ -63,3 +63,7 @@ dialog .remove{color:var(--accent);text-decoration:underline}
  #faq{grid-template-columns:1fr;gap:0}
  article{padding:28px}
 }
+@media(min-width:900px) and (max-height:720px){
+ .hero .wrap{padding-block:48px}
+ h1{font-size:min(10vw,132px)}
+}

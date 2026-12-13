@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forma — Residential interiors, Bengaluru</title>
+<meta name="description" content="Tour three residential interior concepts and build a sample design brief with a cost range for your home.">
+<meta name="theme-color" content="#f6f5ef">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../base.css"><link rel="stylesheet" href="style.css">
+<script defer src="../common.js"></script><script defer src="studio.js"></script>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="#">forma<span>°</span></a>
+  <nav><a href="#work">Projects</a><a href="#approach">Approach</a><a href="#estimate">Cost guide</a></nav>
+  <a class="start" href="#estimate">Start a project <span>↗</span></a>
+</header>
+<main>
+  <section id="work" class="wrap">
+    <div class="intro"><h1>Rooms to <i>live in.</i></h1><p>Residential interiors shaped by natural light, local materials and everyday routines in Bengaluru.</p></div>
+    <figure>
+      <img id="room" fetchpriority="high" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=1900&amp;q=85" alt="Sunlit living area with warm neutral furnishings">
+      <figcaption>
+        <div aria-live="polite"><div id="place" class="tag"></div><h2 id="project"></h2></div>
+        <div class="row"><span id="position"></span><button aria-label="Previous project" id="prev">←</button><button aria-label="Next project" id="next">→</button></div>
+      </figcaption>
+    </figure>
+    <div class="caption"><button class="start" id="details">View project <span>↗</span></button><span>Selected homes &nbsp; / &nbsp; 2024–26</span></div>
+  </section>
+  <section class="section wrap split" id="approach">
+    <div><div class="tag">Our approach</div><h2>From the first sketch<br>to the <i>last detail.</i></h2></div>
+    <div class="process">
+      <div><span>01</span><h3>Listen</h3><p>We start with a walk through your home. Where does the morning light fall? What gets in the way on a busy weekday?</p></div>
+      <div><span>02</span><h3>Shape</h3><p>Review two layout options, compare real material samples and agree on a room-by-room budget.</p></div>
+      <div><span>03</span><h3>Make</h3><p>Our studio coordinates carpenters and contractors, checks finishes on site and walks you through the completed home.</p></div>
+    </div>
+  </section>
+  <section id="estimate" class="section">
+    <div class="wrap split">
+      <div><div class="tag">Cost guide</div><h2>Plan your <i>space.</i></h2>
+        <p>Choose a scope and finish to see an illustrative budget. You can copy the details as a starting point for a conversation.</p>
+        <p class="note">Fictional demo rates. The range excludes structural work, appliances and taxes. It isn’t a quote.</p>
+      </div>
+      <form>
+        <div class="row"><label for="area">Floor area</label><output id="size" for="area"></output></div>
+        <input type="range" min="200" max="4000" step="50" value="1000" id="area">
+        <div class="selects">
+          <label>Project scope<select id="scope"><option value="0">Furnishing</option><option value="1" selected>Full interiors</option><option value="2">Renovation</option></select></label>
+          <label>Finish<select id="finish"><option value="0">Essential</option><option value="1" selected>Signature</option><option value="2">Bespoke</option></select></label>
+        </div>
+        <div class="result">Sample budget range<output id="budget" for="area scope finish" aria-live="polite"></output></div>
+        <button class="cta" type="submit">Preview project brief <span>↗</span></button>
+      </form>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><a href="#" class="brand">forma°</a><span>Fictional studio · Concept projects</span><a href="../">More projects by Garv ↗</a></div></footer>
+</body></html>

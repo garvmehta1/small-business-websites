@@ -1,0 +1,60 @@
+:root{--ink:#2a3025;--bg:#f8f7f2;--tint:#dfdfd5;--accent:#303e32;--on:white}
+.wrap{width:min(91%,1480px)}
+h1,h2,h3,.brand,#budget{font-family:'Instrument Serif',Georgia,serif;font-weight:400;line-height:1;letter-spacing:-.03em}
+.brand{font-size:54px;letter-spacing:-.055em}
+.brand span{font-size:.75em;vertical-align:top}
+header{border-bottom:1px solid #2932254d}
+nav{font-weight:500}
+.start{display:inline-flex;align-items:center;gap:18px;font-weight:500;border-bottom:1px solid;font-size:15px}
+.start span,.cta span{font-size:22px}
+.start:hover{opacity:.65}
+.intro,.caption,figcaption{display:flex;align-items:center;justify-content:space-between;gap:22px}
+.intro{padding:clamp(28px,3.2vw,58px) 0}
+h1{font-size:clamp(68px,8.4vw,140px)}
+.intro p{width:min(32%,356px);font-size:clamp(15px,1.2vw,19px)}
+figure{position:relative;background:var(--accent);color:white;overflow:hidden}
+figure img{height:clamp(370px,58svh,760px)}
+figcaption{position:absolute;inset:auto 0 0;padding:90px 3.5% 3.5%;background:linear-gradient(transparent,#141b14b8);align-items:flex-end}
+h2{font-size:clamp(48px,5vw,88px);margin-top:20px}
+figcaption h2{font-size:clamp(42px,4.2vw,70px);margin-top:10px}
+figcaption button{border-radius:50%;border:1px solid #fffe;width:52px;height:52px;font-size:25px}
+figcaption button:hover{background:white;color:var(--ink)}
+#position{margin-right:20px;font-variant-numeric:tabular-nums}
+.caption{font-size:14px;padding-top:16px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:8%}
+.process>div{border-top:1px solid #0004;padding:24px 0;display:grid;grid-template-columns:45px 1fr;align-items:center;gap:12px}
+h3{font-size:38px}
+.process p{grid-column:2}
+.split p{max-width:450px;color:#4d554a;line-height:1.7}
+#estimate{background:#e7e8df}
+#estimate p{margin-top:28px}
+.note{font-size:14px}
+form{background:var(--bg);padding:clamp(22px,3.5vw,62px)}
+#size{font-weight:600}
+input{accent-color:var(--accent);width:100%;margin:24px 0 36px;cursor:pointer}
+.selects{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+select{display:block;width:100%;background:none;border:0;border-bottom:1px solid;padding:12px 0;border-radius:0}
+.result{margin:36px 0 26px}
+#budget{display:block;margin-top:10px;font-size:clamp(32px,3vw,56px)}
+form .cta{width:100%;justify-content:space-between;font-weight:500}
+dialog h2{font-size:42px;margin:0}
+dialog img{aspect-ratio:1.7;margin-bottom:16px}
+@media(max-width:850px){
+ .split{grid-template-columns:1fr;gap:36px}
+ .intro{display:block}
+ .intro p{margin-top:20px;width:100%;max-width:400px}
+ h1{font-size:clamp(54px,13.6vw,94px)}
+}
+@media(max-width:760px){
+ .brand{font-size:42px}
+ .start{font-size:14px;gap:12px}
+ figure img{height:54svh;min-height:360px}
+ figcaption{display:block;padding:80px 22px 22px}
+ figcaption .row{margin-top:22px;justify-content:flex-end;gap:10px}
+ #position{margin-right:auto}
+ figcaption button{width:44px;height:44px}
+ .caption{font-size:12px;gap:6px}
+ .selects{gap:20px;grid-template-columns:1fr}
+ .process>div{grid-template-columns:26px 1fr}
+}
+@media(max-width:360px){.caption>span{display:none}}
